@@ -3,9 +3,12 @@ This entire mod focus is all modifiers. Your goal is to decide what modifiers yo
 
 # Mod Features
 ### Province Buildings
-Urban Center: Gives Factory Throughput
+
+![image](https://github.com/user-attachments/assets/0d271caa-d13a-4992-b105-5f3c241fb55b)
+
+Urban Center: Gives Factory Throughput (Requires More Tech to increase level)
 Farmland Expansion: Increases Farmland Size (Great for focusing specific rgo's like silk)
-Mine Expansion: Increases mine size
+Mine Expansion: Increases mine size (Requires More Tech to increase level)
 
 ### Nation Tradition
 Most or all nations will have a Tradition modifier (Ex: France)
@@ -46,9 +49,9 @@ Province Selector is a State and Province Modifier screen each with bonuses you 
 ### Reforms
 
 Reforms are very different from normal mods
-Research & Development: As your literacy goes up you can increase the R&D to get more Research Points with a tax debuff.
-Conscription: You can move up or down for Troop XP or Mob Size.
-Healthcare: Requires Medicine tech and can be changed via a decision.
+* Research & Development: As your literacy goes up you can increase the R&D to get more Research Points with a tax debuff.
+* Conscription: You can move up or down for Troop XP or Mob Size.
+* Healthcare: Requires Medicine tech and can be changed via a decision.
 
 ![image](https://github.com/user-attachments/assets/5955146e-1857-4388-ac6e-445e49e5fa51)
 
