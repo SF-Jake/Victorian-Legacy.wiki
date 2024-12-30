@@ -6,9 +6,9 @@ This entire mod focus is all modifiers. Your goal is to decide what modifiers yo
 
 ![image](https://github.com/user-attachments/assets/0d271caa-d13a-4992-b105-5f3c241fb55b)
 
-Urban Center: Gives Factory Throughput (Requires More Tech to increase level)
-Farmland Expansion: Increases Farmland Size (Great for focusing specific rgo's like silk)
-Mine Expansion: Increases mine size (Requires More Tech to increase level)
+* Urban Center: Gives Factory Throughput (Requires More Tech to increase level)
+* Farmland Expansion: Increases Farmland Size (Great for focusing specific rgo's like silk)
+* Mine Expansion: Increases mine size (Requires More Tech to increase level)
 
 ### Nation Tradition
 Most or all nations will have a Tradition modifier (Ex: France)
