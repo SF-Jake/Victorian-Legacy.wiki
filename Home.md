@@ -22,6 +22,7 @@ Most or all nations will have a Tradition modifier (Ex: France)
 ![image](https://github.com/user-attachments/assets/6d7c8aed-0aad-4921-b87a-f0250835efc6)
 
 You can choose one of the following every 10-15 years (Modifiers do not stack).
+
 **WARNING You can't get rid of the modifier once you've selected it.**
 
 ![image](https://github.com/user-attachments/assets/96ad460b-c887-4905-9012-8798871b31f4)
