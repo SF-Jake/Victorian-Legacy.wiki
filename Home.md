@@ -17,11 +17,7 @@ Most or all nations will have a Tradition modifier (Ex: France)
 
 
 ### National Idea
-1 Research Point Cost Tech that gives you bonuses
-**NATIONAL IDEAS NO LONGER REQUIRE TECH YOU GET AN EVENT POP.**
-![image](https://github.com/user-attachments/assets/6d7c8aed-0aad-4921-b87a-f0250835efc6)
-
-You can choose one of the following every 10-15 years (Modifiers do not stack).
+Every 10-15 Years you will get a new event popup for a choice of modifiers (Modifiers do not stack).
 
 **WARNING You can't get rid of the modifier once you've selected it.**
 
