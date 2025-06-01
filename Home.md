@@ -25,7 +25,7 @@ You can choose one of the following every 10-15 years (Modifiers do not stack).
 
 **WARNING You can't get rid of the modifier once you've selected it.**
 
-![image](https://github.com/user-attachments/assets/96ad460b-c887-4905-9012-8798871b31f4)
+![image](https://github.com/user-attachments/assets/1544c81d-df04-479e-821a-f76ff811fd9e)
 
 ### Row Completion
 Every row of tech you complete will give you a bonus modifier which can be viewed under the Row Completion Tab.
