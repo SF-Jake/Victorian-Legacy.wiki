@@ -55,7 +55,7 @@ Reforms are very different from normal mods
 * Conscription: You can move up or down for Troop XP or Mob Size.
 * Healthcare: Requires Medicine tech and can be changed via a decision.
 
-![image](https://github.com/user-attachments/assets/5955146e-1857-4388-ac6e-445e49e5fa51)
+![image](https://github.com/user-attachments/assets/5ab7dc45-4e20-4b2e-a219-5c138bb6d225)
 
 ### National Value
 
