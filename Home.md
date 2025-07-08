@@ -3,7 +3,7 @@ This entire mod focus is all modifiers. Your goal is to decide what modifiers yo
 
 # Mod Features
 ### [Province Buildings](Province-Buildings)
-### [Nation Tradition](Nation-Tradition)
+### [Nation Traditions](Nation-Tradition)
 ### [National Idea](National-Idea)
 ### [Row Completion](Row-Completion)
 ### [Province Selector](Province-Selector)
