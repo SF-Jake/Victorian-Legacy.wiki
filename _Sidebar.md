@@ -1,5 +1,7 @@
 * [Home](home)
   * [Province Buildings](Province-Buildings)
   * [Nation Tradition](Nation-Tradition)
-  * 
-  * 
+  * [National Idea](National-Idea)
+  * [Row Completion](Row-Completion)
+  * [Province Selector](Province-Selector)
+  * [Reforms](Reforms)
