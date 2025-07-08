@@ -1,5 +1,7 @@
-![image](https://github.com/user-attachments/assets/0d271caa-d13a-4992-b105-5f3c241fb55b)
+![image](https://github.com/user-attachments/assets/d8f4dbaa-65ca-4c9e-a85e-2ee92bee1273)
 
-* Urban Center: Gives Factory Throughput (Requires More Tech to increase level)
-* Farmland Expansion: Increases Farmland Size (Great for focusing specific rgo's like silk)
-* Mine Expansion: Increases mine output (Requires More Tech to increase level)
+| Building | Bonus (Per Level) | Capitalist can fund? | Requires tech for levels |
+| --- | --- | --- | --- | --- |
+| Urban Center | Factory Throughput: +8.0% | ✅ | ✅ | 
+| Farmland Expansion | Farm Size: +10.0% | ❌ | ❌ |
+| Mine Expansion | Mining Efficiency: +25.0% | ✅ | ✅ |
