@@ -1,2 +1,2 @@
 * [Home](home)
-* [Province Buildings](Province Buildings)
+* [Province Buildings](province_buildings)
