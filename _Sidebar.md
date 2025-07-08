@@ -1,2 +1,3 @@
 * [Home](home)
-* [Province Buildings](province_buildings)
+* [Province Buildings](Province-Buildings)
+* [Nation Tradition](Nation-Tradition)
