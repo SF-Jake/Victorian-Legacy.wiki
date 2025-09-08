@@ -1,5 +1,5 @@
 Reforms are very different from normal mods
-* Research & Development: As your literacy goes up you can increase the R&D to get more Research Points with a tax debuff.
+* Research & Development: As your literacy goes up you can increase the R&D to get more Research Points with a infamy debuff.
 * Conscription: You can move up or down for Troop XP or Mob Size.
 * Healthcare: Requires Medicine tech and can be changed via a decision.
 
