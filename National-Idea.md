@@ -2,6 +2,7 @@ Every 10-15 Years you will get a new event popup for a choice of modifiers.
 
 > [!WARNING]
 > You can't get rid of the modifier once you've selected it.
+
 > [!WARNING]
 > Modifiers do not stack
 
