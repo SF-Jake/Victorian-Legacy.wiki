@@ -5,3 +5,4 @@
   * [Row Completion](Row-Completion)
   * [Province Selector](Province-Selector)
   * [Reforms](Reforms)
+  * [Nation Flavor](Nation-Flavor)
