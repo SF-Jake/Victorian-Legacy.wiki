@@ -2,7 +2,7 @@
 
 **National Idea Display**
 
-Each nation will have a row of icons located on there capital listing which National Ideas they have selected.
+Each nation will have a row of icons located on there capital listing which [National Idea](https://github.com/SF-Jake/Victorian-Legacy/wiki/National-Idea) they have selected.
 Hovering over each one will display when it unlocks and what they selected.
 
 <img width="182" height="150" alt="image" src="https://github.com/user-attachments/assets/e6bc38f2-9860-4222-ae9a-06fe6f9e9caf" />
